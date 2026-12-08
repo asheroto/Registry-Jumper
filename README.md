@@ -1,6 +1,6 @@
 https://github.com/user-attachments/assets/315e0dfc-f299-481c-b98e-46bec33baea0
 
-[![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/oeclndhlgfilojjhmciifnjopekeieei?label=Chrome%20Web%20Store%20users)](https://chromewebstore.google.com/detail/Registry-Jumper/oeclndhlgfilojjhmciifnjopekeieei)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-install-blue?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/Registry-Jumper/oeclndhlgfilojjhmciifnjopekeieei)
 [![GitHub Downloads - All Releases](https://img.shields.io/github/downloads/asheroto/Registry-Jumper/total?label=release%20downloads)](https://github.com/asheroto/Registry-Jumper/releases)
 [![Release](https://img.shields.io/github/v/release/asheroto/Registry-Jumper)](https://github.com/asheroto/Registry-Jumper/releases)
 [![GitHub Release Date - Published_At](https://img.shields.io/github/release-date/asheroto/Registry-Jumper)](https://github.com/asheroto/Registry-Jumper/releases)
