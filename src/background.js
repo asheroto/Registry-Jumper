@@ -12,6 +12,7 @@ var validPrefixes = [
 
 // Function to send native message
 var openInRegJump = function (selectedText) {
+  selectedText = selectedText.replace(/\//g, "\\"); // Convert forward slashes to backslashes
   chrome.runtime.sendNativeMessage('com.asheroto.regjump', { text: selectedText.trim() }, function (response) {
     if (chrome.runtime.lastError) {
       if (chrome.runtime.lastError.message === "Specified native messaging host not found.") {

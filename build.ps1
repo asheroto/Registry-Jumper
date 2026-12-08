@@ -169,3 +169,6 @@ try {
 
 Write-Output ""
 Write-Output "Test extension by reloading extension in the browser."
+Write-Output "Find the extension folder and run install.cmd to install the latest to ""%LOCALAPPDATA%\Registry Jumper"""
+Write-Output "For development purposes, add the extension's ID to allowed_origins in"
+Write-Output "     ""%LOCALAPPDATA%\Registry Jumper\host\nativehost.json"""
